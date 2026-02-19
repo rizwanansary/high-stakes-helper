@@ -44,6 +44,8 @@ env/
 # Tool-specific
 .specstory/
 .factory/
+.cursor/
+.cursor/commands
 
 # Logs
 *.log
