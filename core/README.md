@@ -1,6 +1,6 @@
-# Task Management System with MCP Server
+# High stakes communication Helper
 
-A reusable task management system for AI assistants (Claude, GPT, etc.) with intelligent deduplication and organization.
+A high-stakes communication helper for AI assistants (Claude, GPT, etc.) with intelligent deduplication and organization.
 
 ## Core Features
 
